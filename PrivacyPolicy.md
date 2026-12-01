@@ -1,8 +1,16 @@
-PolyBase simply doesnt collect any of your data...
+PolyBase simply doesnt collect any of your data but there is still some things to mention
 
-due to PolyBase being static service with no much of customisation and other things, we dont need your data and you are completely safe using it, without being worried of data leak that reveals all of your private info
+# 1. Data Collection
+we dont even dare to touch some of your data for now. 
 
-since i have to probably fill this page only thing i can say is...
+If anything happens its probably discord messing with some services
+
+# 2. Polytoria Data
+All the info is taken from official polytoria HTTP service that you can visit by simply searching "Polytoria REST API" in your browser's search bar
+
+---
+
+Thats all what i had to say sooo....
 
 Let sun shine bright, look at the sunshine and make your way into life with no worries
 
